@@ -3,6 +3,9 @@ Welcome to the nodeschool wiki!
 ## Philip Roberts: What the heck is the event loop anyway?
 https://www.youtube.com/watch?v=8aGhZQkoFbQ
 
+## What is the JavaScript Event Loop?
+http://altitudelabs.com/blog/what-is-the-javascript-event-loop/
+
 ## process.nextTick(callback[, arg][, ...])  
 callback Function   
 Once the current event loop turn runs to completion, call the callback function.   
@@ -29,4 +32,3 @@ http://davidshariff.com/blog/javascript-scope-chain-and-closures/#first-article
 
 ## Chaining Variable Assignments in JavaScript: Words of Caution
 http://davidshariff.com/blog/chaining-variable-assignments-in-javascript-words-of-caution/#first-article
-
